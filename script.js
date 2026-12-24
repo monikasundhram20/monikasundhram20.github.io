@@ -9,11 +9,19 @@
   }
 
   // Mobile Menu Toggle
+  const menuClose = document.getElementById("menuClose");
   if (menuToggle && navMenu) {
     menuToggle.addEventListener("click", function () {
       const isOpen = navMenu.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
+
+    if (menuClose) {
+      menuClose.addEventListener("click", function () {
+        navMenu.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    }
 
     navMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
