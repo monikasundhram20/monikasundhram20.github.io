@@ -469,7 +469,7 @@ button {
   width: 360px;
   border-radius: 24px 24px 0 0;
   object-fit: cover;
-  mix-blend-mode: multiply;
+  object-position: top center;
 }
 
 .hire-stamp {
@@ -718,9 +718,10 @@ button {
 }
 
 .about-circle-bg img {
-  width: 92%;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  mix-blend-mode: multiply;
+  object-position: top center;
 }
 
 .stacked-pills {
