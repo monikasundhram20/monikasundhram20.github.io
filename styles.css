@@ -441,21 +441,14 @@ button {
 }
 
 .hero-oval-bg {
-  position: absolute;
-  bottom: 10px;
-  width: 340px;
-  height: 360px;
-  background: var(--amber);
-  border-radius: 52% 48% 46% 54% / 58% 46% 54% 42%;
-  transform: rotate(-8deg);
-  z-index: 0;
+  display: none;
 }
 
 .hero-oval-arc {
   position: absolute;
-  bottom: 18px;
-  width: 355px;
-  height: 370px;
+  bottom: 10px;
+  width: 340px;
+  height: 340px;
   border-radius: 50%;
   border-left: 2px solid #222222;
   transform: rotate(-14deg);
@@ -466,10 +459,12 @@ button {
 .hero-portrait {
   position: relative;
   z-index: 1;
-  width: 360px;
-  border-radius: 24px 24px 0 0;
+  width: 320px;
+  height: 320px;
+  margin-bottom: 10px;
+  border-radius: 50%;
   object-fit: cover;
-  object-position: top center;
+  object-position: center 20%;
 }
 
 .hire-stamp {
